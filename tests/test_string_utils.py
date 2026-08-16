@@ -13,5 +13,9 @@ def test_is_palindrome_false():
     assert is_palindrome("hello") is False
 
 
+def test_is_palindrome_empty_string():
+    assert is_palindrome("") is True
+
+
 def test_count_vowels():
     assert count_vowels("Hello World") == 3
